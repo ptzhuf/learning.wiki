@@ -33,7 +33,6 @@
 		</dependency></code></pre>
 * 当同一个句式含有不同的符号时，cucumber生成的代码提示是不会主动区分这两个句式对应的方法名的，也就是会出现同名方法的情况。。。
 <pre><code>
-
 功能: 计算机加法
 	场景: 使用加法
 		假设我进入了计算器页面
@@ -42,9 +41,9 @@
 		同时又单击了+按钮
 		同时又单击了-按钮
 		那么应该在结果框里显示2 
+</code></pre>
 
-***
-
+<pre><code>
 @当("^又单击了\\+按钮$")
 public void 又单击了_按钮() throws Throwable {
     // Write code here that turns the phrase above into concrete actions
