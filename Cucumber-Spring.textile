@@ -42,7 +42,6 @@
 		同时又单击了-按钮
 		那么应该在结果框里显示2 
 </code></pre>
-
 <pre><code>
 @当("^又单击了\\+按钮$")
 public void 又单击了_按钮() throws Throwable {
@@ -56,3 +55,4 @@ public void 又单击了_按钮() throws Throwable {
     throw new PendingException();
 }
 </code></pre>
+* 在测试spring mvc的时候如果遇到了无法初始化wac（webApplicationContext）那么一般是POM中没有加入cucumber-spring或者是其他的原因导致测试类没有通过spring注入，导致wac没有注入成功
