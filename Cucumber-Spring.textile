@@ -48,7 +48,8 @@ public void 又单击了_按钮() throws Throwable {
     // Write code here that turns the phrase above into concrete actions
     throw new PendingException();
 }
-
+</code></pre>
+<pre><code>
 @当("^又单击了-按钮$")
 public void 又单击了_按钮() throws Throwable {
     // Write code here that turns the phrase above into concrete actions
